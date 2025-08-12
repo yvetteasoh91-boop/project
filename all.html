@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="icons/fonts/remixicon.css">
+    <title>barbeque</title>
+</head>
+<style>
+    body{
+        background-color: #fff;
+    }
+    .item {
+    text-decoration: none;
+    padding: 20px;
+    color: #000000;
+    
+}
+#topbar {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    
+}
+/*Home*/
+.item.active {
+    color: #0e7a26;
+    font-weight: bold;
+    font-size: larger;
+}
+.item.active:hover {
+color: blue;
+background-color: #0e7a26;
+border-radius: 100px;
+transition: all 0.5s ease-in-out;
+}
+/* search box */
+.searchbox {
+    position: relative;
+    border: 1px solid #247e27;
+border-radius: 20px;
+padding: 5px;
+padding-left: 10px;
+overflow: hidden;
+color: black;
+}
+.searchbox input {
+outline: none;
+border: none;
+width: 90%;
+background-color: transparent;
+}
+.searchbox button {
+    outline: none;
+    border: none;
+    color: black;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+
+    position: absolute;
+    right: 5px;
+    top: 0;
+    height: 100%;
+    
+    
+}
+.logo{
+    font-weight: bolder;
+    font-size: larger;
+    color: rgb(29, 95, 29);
+    cursor: progress;
+    transition: all;
+    animation: slideInv 0.6s ease;
+}
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.orders{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-direction: row;
+            padding: 50px;
+        }
+        .order{
+            background-color: #b8865b;
+            width: 30%;
+            border-radius: 20px;
+
+        }
+        .order-btn button{
+        color: #fff;
+        background-color: #ff963a;
+        width: 60px;
+        text-transform: capitalize;
+        font-weight: bold;
+        border-radius: 50px;
+        border: none;
+        margin-left: 80%;
+        font-size: 20px;
+        padding: 2px;
+        }
+        .order-btn{
+            padding: 20px;
+
+        }
+        
+        .order1-img img{
+            width: 300px;
+            height: 320px;
+            border-radius: 20px;
+        }
+        .order-btn button{
+            outline: none;
+            border: none;
+            background-color: #ff963a;
+            color: #fff;
+            font-weight: lighter;
+            font-size: 10px;
+            border-width: 10px;
+            border-left: 10px;
+            border-right: 10px;
+            border-radius: 20px;
+            padding: 10px 10px;
+            margin-left: 180px;
+            cursor: pointer;
+            transition: all 0.5s ease-in-out;
+        }
+
+        .order-btn button:hover {
+            cursor: pointer;
+            background-color: white;
+            color: #ff963a;
+            border: 1px solid orange;
+        }
+        .order1{
+        background-color: #b8865b;
+        border-radius: 20px;
+        width: 300px;
+        }
+        .order-list{
+            font-weight: bold;
+        }
+        .order2{
+            background-color: #b8865b;
+        border-radius: 20px;
+        width: 300px;
+        }
+        .order2-img img{
+            width: 300px;
+            height: 320px;
+            border-radius: 20px;  
+        }
+        .order3{
+            background-color: #b8865b;
+        border-radius: 20px;
+        width: 300px;
+        }
+        .order3-img img{
+            width: 300px;
+            height: 320px;
+            border-radius: 20px;  
+        }
+        .price-tag{ 
+            background-color: rgb(35, 90, 35);
+            color: #fff;
+            border-radius: 50px;
+            position: absolute;
+            width: 5%;
+            text-align: center;
+        }
+</style>
+<body>
+    <nav id="topbar">
+            <div class="logo" id="">
+                <h1>All You Can Eat</h1>
+            </div>
+            <div class="items">
+                <a href="index.html" class="item active">Recipes</a>
+                <a href="#" class="item">About</a>
+                <a href="#" class="item"></a>
+                <a href="#" class="item">Contact</a>
+            </div>
+            <div class="search">
+                <div class="searchbox">
+                    <input type="text" placeholder="Search Food">
+                    <button><i class="ri-search-line"></i></button>
+                </div>
+            </div>
+        </nav>
+        <div class="start">
+            <div class="col">
+                <div class="img-container">
+                    <img src="" weight="100%" height="20vh" alt="">
+                </div>
+            </div>
+        </div>
+        <!--charts list-->
+    <div class="orders">
+        <div class="order1">
+            <div class="order1-img">
+                <img src="img/Screenshot_20250710_192502_com.freepikcompany.freepik~2.jpg" alt=" Chicken barbeque">
+            </div>
+            <!--<div class="order-list">Apple-Orange Delite</div>
+            <p>A mixeture of apples oranges and garden grapes</p>-->
+            <div class="price-tag">$500</div>
+            <div class="order-btn"><a href="order.html" class="item"><button>order</button></a></div>
+        </div>
+    
+        <div class="order2">
+            <div class="order2-img">
+                <img src="img/Screenshot_20250710_185552_com.freepikcompany.freepik~2.jpg" alt="Grilled Barbeque">
+            </div>
+            <!--<div class="order-list">Fruits-Garden coozine</div>
+            <p>Friendly fruits garden with all the great mixeture of fruits banana,oranges,grapes,apples
+                pinapples,paw-paw,star fruits,sizzling leaves.
+            </p>-->
+            <div class="price-tag">$300</div>
+            <div class="order-btn"><a href="order.html" class="item"><button>order</button></a></div>
+        </div>
+    
+        <div class="order3">
+            <div class="order3-img">
+                <img src="img/1870.jpg" alt="Beef Barbeque">
+            </div>
+            <!--<div class="order-list">Cupplings</div>
+            <p>mixeture of small compound fruits grapes, mango and apples</p>-->
+            <div class="price-tag">$400</div>
+            <div class="order-btn"><a href="order.html" class="item"><button>order</button></a></div>
+        </div>
+    
+        </div>
+</body>
+</html>
